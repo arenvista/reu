@@ -1,0 +1,16 @@
+Current Courses ---
+    * Real Analysis [n/a]
+    * Numerical Linear Algebra [n/a]
+    * Math Seminar [n/a]
+    * Data Structures [n/a]
+Prior Courses ---
+    * Computer Science I [A]
+    * Computer Science II [A]
+    * Physics I [A]
+    * Mathematical Reasoning [A]
+    * Multivariate Calculus [A]
+    * Linear Algebra [A]
+    * Differential Equations [A]
+    * Discrete Mathematics [A] 
+    * Calculus I [A]
+    * Calculus II [B]
