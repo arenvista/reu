@@ -1,4 +1,13 @@
 # REU Interest List
+---
+* **[]**
+  - Match Potential: 
+  - Interest: 
+  - Location:
+  - Application Deadline: 
+  - Description: 
+  - Website: 
+---
 * **Fields Institute**
   - Match Potential: 1
   - Interest: 2
@@ -136,3 +145,75 @@
   - Description: Research Training in Systems and Quantitative Biology
   - Website: [Yale Systems Biology](https://physics-engineering-biology.yale.edu/summer-research-in-physical-engineering-biology)
   - Post Date: 2 Dec 2025
+
+---
+
+* **University of Maryland**
+  - Match Potential: 4
+  - Interest: 9
+  - Location: UMD
+  - Dates: ?
+  - Application Deadline: Feb 13
+  - Description: "MathQuantum -- using advanced mathematical tools to solve Quantum Information Science research problems Runs for 8 weeks (early June - late July ???)" 
+  - Website: https://mathquantum.umd.edu/fellowship/#undergraduate 
+
+* **Baruch College (CUNY)**
+  - Match Potential: 6
+  - Interest: 9.5
+  - Location: New York
+  - Application Deadline: Feb 15
+  - Description: Combinatorics, discrete probability, theoretical computer science, and related topics 
+  - Website:
+    - https://geometrynyc.wixsite.com/home/combinatorics-reu
+    - https://www.mathprograms.org/db/programs/1837
+
+* **MSRI-UP**
+  - Match Potential: 7
+  - Interest: 9
+  - Location: Berkeley, CA 
+  - Application Deadline: Feb 15 
+  - Description: Numerical Methods for Differential Equations 
+  - Website: 
+    - https://www.slmath.org/msri-up
+    - https://www.slmath.org/msri-up/1172
+    - https://etap.nsf.gov/award/589/opportunity/11467
+
+* **Clarkson University**
+  - Match Potential: 7
+  - Interest: 9
+  - Location: Potsdam, NY 
+  - Application Deadline: Feb 15 
+  - Description: High Performance Computing with Engineering Applications 
+  - Website: 
+    - https://etap.nsf.gov/award/757/opportunity/11744
+    - http://reu-hpc.clarkson.edu/
+
+* **University of Maryland, College Park**
+  - Match Potential: 5
+  - Interest: 9
+  - Location: College Park, MD 
+  - Application Deadline: Feb 16 
+  - Description: Quantum Leap Challenge Institute for Robust Quantum Simulation  
+  - Website: 
+    - https://rqs.umd.edu/education-workforce/undergraduate
+    - https://etap.nsf.gov/award/8352/opportunity/11526
+
+* **Clemson University**
+  - Match Potential: 7.5
+  - Interest: 9
+  - Location: Clemson, SC 
+  - Application Deadline: Feb 16 
+  - Description: Computational number theory 
+  - Website: 
+    - https://huixue.people.clemson.edu/REU.html
+    - https://etap.nsf.gov/award/7448/opportunity/11699
+
+* **UCLA**
+  - Match Potential: 8
+  - Interest: 9.5
+  - Location: Los Angeles, CA 
+  - Application Deadline: Feb 16 
+  - Description: Computational and Applied Mathematics REU; projects TBA 
+  - Website: 
+    - https://www.mathprograms.org/db/programs/1877
+    - https://sites.google.com/view/haydenschaeffer/reu-2026
